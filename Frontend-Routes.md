@@ -2,10 +2,10 @@
 * <code>Root</code>
   * <code>App</code>
     * <code>NavBar</code>
-    * (main component)
+    * (main component, see below)
     * <code>Footer</code>
 
-# Routes defined in App
+# Main Component
 * <code>/</code> - Homepage
   * <code>Splash</code>
 * <code>/login</code> - Log in page
@@ -16,13 +16,11 @@
   * <code>UserShow</code>
 * <code>/users</code> - Shows all registered users
   * <code>UsersIndex</code>
-* <code>/questions/:questionId</code> - Show question and all its answers
+* <code>/questions/:questionId</code> - Show question, all its answers and answer form
   * <code>QuestionShow</code>
+* <code>/questions/ask</code> - Ask a question
+  * <code>QuestionForm</code>
 * <code>/questions/:questionId/edit</code> - Edit your question
   * <code>QuestionForm</code>
-* <code>/questions/form</code> - Ask a question
-  * <code>QuestionForm</code>
-* <code>/questions/:questionId/ansform</code> - Answer a question
-  * <code>AnswerForm</code>
 * <code>/questions/:questionId/:answerId/edit</code> - Edit your answer
   * <code>AnswerForm</code>
