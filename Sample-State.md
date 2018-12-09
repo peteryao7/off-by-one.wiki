@@ -84,7 +84,7 @@
 		signup: ["Username is taken", "Email is taken"],
 		questionForm: ["Question must have a title and body"],
 		answerForm: ["Answer must have a body"]
-	}
+	},
 
 	session: {
 		currentUserId: 1
