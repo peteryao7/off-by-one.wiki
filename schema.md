@@ -56,5 +56,6 @@
 
 * joins table with <code> users, answers </code>
 * value represents the vote given to the answer
+* total_score represents the net score of upvotes and downvotes
 * author_id references <code> users </code>
 * answer_id references <code> answers </code>
