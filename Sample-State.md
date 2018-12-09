@@ -1,4 +1,4 @@
-	entities: {
+	{entities: {
 		questions: {
 			1: {
 				id: 1,
@@ -88,3 +88,4 @@
 	session: {
 		currentUserId: 1
 	}
+}
