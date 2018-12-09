@@ -1,4 +1,6 @@
-Welcome to the off-by-one wiki!
+Database Schema
+
+# users
 
 | column name | data type | details
 | ----------- | --------- | -------
