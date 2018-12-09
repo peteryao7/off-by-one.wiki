@@ -2,10 +2,10 @@
 * <code>Root</code>
   * <code>App</code>
     * <code>NavBar</code>
-    * (main component, see below)
+    * (main component)
     * <code>Footer</code>
 
-# Main Component
+# Routes
 * <code>/</code> - Homepage
   * <code>Splash</code>
 * <code>/login</code> - Log in page
