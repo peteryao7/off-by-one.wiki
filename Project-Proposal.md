@@ -12,4 +12,4 @@
 | created_at | datetime | not null
 | updated_at | datetime | not null
 
-* index on <pre> username, unique: true <code>
+* index on <p> username, unique: true </p>
