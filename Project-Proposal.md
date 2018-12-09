@@ -13,3 +13,31 @@
 | updated_at | datetime | not null
 
 * index on <code> username, unique: true </code>
+* index on <code> session_token, unique: true </code>
+
+## questions
+
+| column name | data type | details
+| ----------- | --------- | -------
+| id | integer | not null, primary key
+| title | string | not null
+| body | text | not null
+| author_id | integer | not null, foreign key
+| created_at | datetime | not null
+| updated_at | datetime | not null
+
+* author_id references <code> users </code>
+
+## answers - joins table
+
+| column name | data type | details
+| ----------- | --------- | -------
+| id | integer | not null, primary key
+| author_id | integer | not null, foreign key
+| question_id | integer | not null, foreign key
+| body | text | not null
+| created_at | datetime | not null
+| updated_at | datetime | not null
+
+* author_id references <code> users </code>
+* question_id references <code> questions </code>
