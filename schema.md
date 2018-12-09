@@ -47,13 +47,14 @@
 | column name | data type | details
 | ----------- | --------- | -------
 | id | integer | not null, primary key
-| value| integer | not null
+| value | integer | not null
+| total_score | integer | not null
 | answer_id | integer | not null, foreign key
 | author_id | integer | not null, foreign key
 | created_at | datetime | not null
 | updated_at | datetime | not null
 
 * joins table with <code> users, answers </code>
-* value represents how many votes an answer has
+* value represents the vote given to the answer
 * author_id references <code> users </code>
 * answer_id references <code> answers </code>
