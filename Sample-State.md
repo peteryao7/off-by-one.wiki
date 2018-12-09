@@ -1,5 +1,4 @@
-{
-
+<code>{
 	entities: {
 		questions: {
 			1: {
@@ -90,5 +89,4 @@
 	session: {
 		currentUserId: 1
 	}
-
-}
+} </code>
