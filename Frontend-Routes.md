@@ -22,7 +22,7 @@
   * <code>QuestionForm</code>
 * <code>/questions/form</code> - Ask a question
   * <code>QuestionForm</code>
-* <code>/questions/:questionId/:answerId</code> - Answer a question
+* <code>/questions/:questionId/ansform</code> - Answer a question
   * <code>AnswerForm</code>
 * <code>/questions/:questionId/:answerId/edit</code> - Edit your answer
   * <code>AnswerForm</code>
