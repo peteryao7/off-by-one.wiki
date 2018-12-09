@@ -28,7 +28,7 @@
 
 * author_id references <code> users </code>
 
-## answers - joins table
+## answers
 
 | column name | data type | details
 | ----------- | --------- | -------
@@ -39,5 +39,6 @@
 | created_at | datetime | not null
 | updated_at | datetime | not null
 
+* joins table with <code> users, questions </code>
 * author_id references <code> users </code>
 * question_id references <code> questions </code>
