@@ -42,3 +42,18 @@
 * joins table with <code> users, questions </code>
 * author_id references <code> users </code>
 * question_id references <code> questions </code>
+
+## votes
+| column name | data type | details
+| ----------- | --------- | -------
+| id | integer | not null, primary key
+| value| integer | not null
+| answer_id | integer | not null, foreign key
+| author_id | integer | not null, foreign key
+| created_at | datetime | not null
+| updated_at | datetime | not null
+
+* joins table with <code> users, answers </code>
+* value represents how many votes an answer has
+* author_id references <code> users </code>
+* answer_id references <code> answers </code>
