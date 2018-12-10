@@ -4,12 +4,12 @@
 ## API Endpoints
 
 ### <code>users</code>
-* <code>GET /api/users</code>
-* <code>POST /api/users</code>
+* <code>GET /api/users</code> - returns the user's information of questions and answers
+* <code>POST /api/users</code> - sign up
 
 ### <code>session</code>
-* <code>POST/api/session</code>
-* <code>DELETE/api/session</code>
+* <code>POST/api/session</code> - log in
+* <code>DELETE/api/session</code> - log out
 
 ### <code>questions</code>
 * <code>GET /api/questions</code></code> - return all questions
