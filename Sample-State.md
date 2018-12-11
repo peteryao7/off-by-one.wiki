@@ -54,22 +54,6 @@
 			}
 		},
 
-		votes: {
-			4: {
-				id: 4,
-				userId: 12,
-				answerId: 5,
-				value: -1
-			},
-
-			9: {
-				id: 9,
-				userId: 12,
-				answerId: 14,
-				value: 0
-			}
-		}
-
 	},
 
 	ui: {
