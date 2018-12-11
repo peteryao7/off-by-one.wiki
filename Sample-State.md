@@ -26,17 +26,13 @@
 			7: {
 				id: 7,
 				username: "pyao7",
-				email: "py@aa.com",
-				authoredQuestions: [13, 28],
-				votedAnswers: [14, 1, 2]
+				email: "py@aa.com"
 			},
 			
 			12: {
 				id: 12,
 				username: "argerror",
-				email: "argerror@gmail.com",
-				authoredQuestions: [1, 3, 4],
-				votedAnswers: [2, 5]
+				email: "argerror@gmail.com"
 			}
 		},
 		
