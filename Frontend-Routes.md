@@ -22,5 +22,5 @@
   * <code>QuestionForm</code>
 * <code>/questions/:questionId/edit</code> - Edit your question
   * <code>QuestionForm</code>
-* <code>/questions/:questionId/:answerId/edit</code> - Edit your answer
+* <code>/posts/:answerId/edit</code> - Edit your answer
   * <code>AnswerForm</code>
