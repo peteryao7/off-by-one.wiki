@@ -9,12 +9,12 @@ Off By One, a Stack Overflow clone, is a question and answer application where u
 ### 3. Ask Questions
 * Logged in users may ask questions
 * Users must provide a title and body to the question form
-* Users may edit their own questions
+* Users may edit any question
 * Users may delete their own questions
 ### 4. Answer Questions
 * Logged in users may post answers to questions
 * Users must provide a body to the answer form
-* Users may edit their own answers
+* Users may edit any answer
 * Users may delete their own answers
 ### 5. Search for Questions
 * Users and guests may search for questions
