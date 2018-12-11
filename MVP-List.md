@@ -1,7 +1,7 @@
 # MVP List
 Off By One, a Stack Overflow clone, is a question and answer application where users may ask questions, answer questions and upvote or downvote an answer.
 
-### 1. Hosting on Heroku
+### 1. Hosting on Heroku (12/11, 1 day)
 ### 2. User Auth: new account creation, login, and guest/demo login (12/11-12/12, 2 days)
 * Users can sign up, sign in, log out
 * Users can use a demo login to use the site
@@ -21,4 +21,4 @@ Off By One, a Stack Overflow clone, is a question and answer application where u
 ### 6. Upvote / Downvote Answer (12/20, 1 day)
 * Users may upvote or downvote an answer to a question
 * Users may not upvote or downvote an answer more than once
-### 7. Production README (12/21, 0.5 days)
+### 7. Production README (12/21, 1 day)
