@@ -9,8 +9,8 @@
 * <code>PATCH /api/users/:id</code> - edit current user's information
 
 ### <code>session</code>
-* <code>POST/api/session</code> - log in
-* <code>DELETE/api/session</code> - log out
+* <code>POST /api/session</code> - log in
+* <code>DELETE /api/session</code> - log out
 
 ### <code>questions</code>
 * <code>GET /api/questions</code></code> - return all questions
