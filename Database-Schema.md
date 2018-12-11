@@ -48,8 +48,9 @@
 | ----------- | --------- | -------
 | <code>id | integer | not null, primary key
 | <code>value | integer | not null
+| <code>author_id | integer | not null, foreign key
 | <code>q&a_id | integer | not null, foreign key
-| <code>is_question | boolean | not null
+| <code>is_question? | boolean | not null
 | <code>created_at | datetime | not null
 | <code>updated_at | datetime | not null
 
@@ -57,5 +58,5 @@
 * value represents the vote given to the answer
 * author_id references <code> users </code>
 * answer_id references <code> answers </code>
-* if <code>is_question = true</code> : the vote is sent to a question
-* if <code>is_question = false</code> : the vote is sent to an answer
+* if <code>is_question? == true</code> : the vote is sent to a question
+* if <code>is_question? == false</code> : the vote is sent to an answer
