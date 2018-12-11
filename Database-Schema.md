@@ -50,7 +50,7 @@
 | <code>value | integer | not null
 | <code>author_id | integer | not null, foreign key
 | <code>q&a_id | integer | not null, foreign key
-| <code>is_question? | boolean | not null
+| <code>is_question? | boolean | not null, flag for <code>q&a_id</code>
 | <code>created_at | datetime | not null
 | <code>updated_at | datetime | not null
 
