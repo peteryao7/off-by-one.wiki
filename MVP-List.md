@@ -2,7 +2,7 @@
 Off By One, a Stack Overflow clone, is a question and answer application where users may ask questions, answer questions and upvote or downvote an answer.
 
 ### 1. Hosting on Heroku
-### 2. New account creation, login, and guest/demo login
+### 2. User Auth: new account creation, login, and guest/demo login
 * Users can sign up, sign in, log out
 * Users can use a demo login to use the site
 * Users must be logged in to use certain features of the website, like asking a question, posting an answer, and voting on answers
