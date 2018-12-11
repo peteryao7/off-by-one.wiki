@@ -20,6 +20,6 @@
 * <code>DELETE /api/questions/:question_id</code> - delete a question
 
 ### <code>answers</code>
-* <code>POST /api/questions/:question_id</code> - create an answer to the question
-* <code>PATCH /api/posts/:answer_id</code> - edit answer to the question
-* <code>DELETE /api/posts/:answer_id</code> - delete answer to the question
+* <code>POST /api/answers</code> - create an answer to the question
+* <code>PATCH /api/answers/:answer_id</code> - edit answer to the question
+* <code>DELETE /api/answers/:answer_id</code> - delete answer to the question
