@@ -2,7 +2,7 @@ Welcome to the Off By One wiki!
 
 # Off By One Design Documents
 
-[Off By One Live](https://github.com/peteryao7)
+[Off By One Live](https://off-by-one.herokuapp.com/)
 
 * [MVP List](https://github.com/peteryao7/off-by-one/wiki/MVP-List)
 * [Database Schema](https://github.com/peteryao7/off-by-one/wiki/Database-Schema)
